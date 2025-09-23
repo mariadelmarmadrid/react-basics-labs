@@ -47,3 +47,7 @@ div {
   color: #f0f0f0;
   margin-top: 15px;
 }
+
+.priority {
+  font-weight: bold;
+}
